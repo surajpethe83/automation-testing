@@ -1,0 +1,43 @@
+package testngannotations;
+
+public class TestNGAnnotations {
+	
+	
+	public void beforeSuit() {
+		
+	}
+	
+public void beforeTest() {
+		
+	}
+	
+
+public void beforeClass() {
+	
+}
+
+public void beforeMethod() {
+	
+}
+
+public void test() {
+	
+}
+
+public void afterMethod() {
+	
+}
+
+public void afterClass() {
+	
+}
+
+public void afterTest() {
+	
+}
+
+public void afterSuit() {
+	
+}
+
+}

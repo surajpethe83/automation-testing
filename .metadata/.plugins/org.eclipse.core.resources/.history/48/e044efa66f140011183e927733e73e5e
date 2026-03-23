@@ -1,0 +1,11 @@
+package testngannotations;
+
+
+public class ParametarizationTest {
+
+	public void launchApp() {
+		
+		
+	}
+	
+}

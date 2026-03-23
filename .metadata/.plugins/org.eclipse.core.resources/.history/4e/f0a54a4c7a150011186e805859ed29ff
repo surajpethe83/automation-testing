@@ -1,0 +1,11 @@
+package stringpackage;
+
+public class ReverseEachCharInString {
+	
+	String s = "Jave is programming language";
+	
+	public static void main(String[] args) {
+		
+	}
+
+}

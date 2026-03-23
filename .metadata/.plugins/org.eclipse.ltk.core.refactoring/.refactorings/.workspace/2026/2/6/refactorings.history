@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;AjayAutomationJava&apos; to &apos;AjayJavaPractice&apos;" description="Rename resource &apos;AjayAutomationJava&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/AjayAutomationJava" name="AjayJavaPractice" stamp="1770439720814" updateReferences="true"/>
+</session>

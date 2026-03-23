@@ -1,0 +1,54 @@
+package tutorialninja.register;
+
+import java.time.Duration;
+import java.util.Date;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+public class TC_RF_003 {
+
+	public String generate_New_Email() {
+		Date date = new Date();
+		return date.toString().replaceAll("\\s", "").replaceAll("\\:", "") + "@gmail.com";
+	}
+
+	@Test
+	public void verifyRegisterAccountWithAllFields() {
+		generate_New_Email();
+		WebDriver driver = new ChromeDriver();
+		driver.get("https://tutorialsninja.com/demo/");
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(3));
+		driver.manage().window().maximize();
+
+		driver.findElement(By.xpath("//span[text()='My Account']")).click();
+		driver.findElement(By.linkText("Register")).click();
+		driver.findElement(By.id("input-firstname")).sendKeys("Suraj");
+		driver.findElement(By.id("input-lastname")).sendKeys("Pethe");
+		driver.findElement(By.id("input-email")).sendKeys(generate_New_Email());
+		driver.findElement(By.id("input-telephone")).sendKeys("9889889881");
+
+		driver.findElement(By.id("input-password")).sendKeys("Apple@123");
+		driver.findElement(By.id("input-confirm")).sendKeys("Apple@123");
+		driver.findElement(By.xpath("//input[@name='newsletter'][@value='1']")).click();
+		driver.findElement(By.id("//input[@name='agree']")).click();
+
+		driver.findElement(By.id("//input[@type='submit']")).click();
+
+		Assert.assertTrue(driver.findElement(By.linkText("Logout")).isDisplayed());
+		Assert.assertTrue(driver.findElement(By.xpath("//ul[@class='breadcrumb']//a[text()='Success']")).isDisplayed());
+	
+	String expectedProperdetailsOne = "Your Account Has Been Created!";
+	String expectedProperdetailsTwo = "Congratulations! Your new account has been successfully created!s";
+	String expectedProperdetailsThree = "You can now take advantage of member privileges to enhance your online shopping experience with us.";
+	String expectedProperdetailsFour = "If you have ANY questions about the operation of this online shop, please e-mail the store owner.";
+	String expectedProperdetailsFive = "A confirmation has been sent to the provided e-mail address. If you have not received it within the hour, please ";
+	String expectedProperdetailsSix = "contact us";
+	
+	String actualProperDetails = driver.findElement(By.id("content"));
+	
+	}
+}

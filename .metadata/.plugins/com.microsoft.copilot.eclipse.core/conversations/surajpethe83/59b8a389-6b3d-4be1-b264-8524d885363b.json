@@ -1,0 +1,29 @@
+{
+  "conversationId": "59b8a389-6b3d-4be1-b264-8524d885363b",
+  "title": "update my script",
+  "requesterUsername": "surajpethe83",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "update my script"
+      },
+      "currentDocument": {
+        "uri": "/OrangeHRM/src/test/java/ui_verification/Broken_Links.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "GPT-5 mini",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "1cc2f54a-9c0f-4992-acaf-8b4b5af9252b",
+      "role": "user",
+      "timestamp": "2026-02-24T18:24:16.029278500Z"
+    }
+  ],
+  "creationDate": "2026-02-24T18:24:15.893354900Z",
+  "lastMessageDate": "2026-02-24T18:24:15.893354900Z"
+}

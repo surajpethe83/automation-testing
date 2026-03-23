@@ -1,0 +1,21 @@
+package testngannotations;
+
+import java.sql.Driver;
+
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+
+public class ParametarizationTest {
+
+	
+	@Test
+	@Parameters({"browser","env"})
+	public void launchApp(String browser, String env) {
+		
+		if(browser.equalsIgnoreCase("chrome")) {
+			driver = new ChromeDriver();
+		}
+		
+	}
+	
+}

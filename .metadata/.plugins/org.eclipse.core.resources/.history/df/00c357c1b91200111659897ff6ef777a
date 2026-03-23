@@ -1,0 +1,21 @@
+package stringpackage;
+
+public class StringReverseWithMethod {
+
+	public static void main(String[] args) {
+
+//		String s = "Ajay Automation";
+//		char a[] = s.toCharArray();
+			
+		int n = 5488929;
+		String s = Integer.toString(n);
+
+		StringBuilder str = new StringBuilder(s);
+
+		System.out.println(str.reverse());
+
+		int num = Integer.parseInt(str.toString());
+
+		System.out.println(num);
+	}
+}

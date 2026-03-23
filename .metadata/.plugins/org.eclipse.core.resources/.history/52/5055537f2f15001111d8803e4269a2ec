@@ -1,0 +1,17 @@
+package exceptionhandling;
+
+public class ThrowsKeywordClass {
+	
+	public static void checkNum(int n) {
+		
+		if(n<0) {
+			throw new Exception("Negative Number");
+		}
+	}
+	
+	
+	public static void main(String[] args) {
+		
+	}
+
+}

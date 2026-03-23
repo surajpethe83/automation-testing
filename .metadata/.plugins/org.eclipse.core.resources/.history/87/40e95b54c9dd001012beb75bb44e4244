@@ -1,0 +1,26 @@
+package tutorialninja.login;
+
+import java.util.Properties;
+
+import org.testng.annotations.Test;
+
+import basepackage.BaseClassLogin;
+import pages.LoginPage;
+import utils.CommonUtils;
+
+public class TC_LF_015 extends BaseClassLogin{
+
+	Properties prop;
+	
+	@Test
+	public void verifyPasswordIsStoredIntoHTMLPage() {
+		
+		prop = CommonUtils.loadProperties();
+		LoginPage login = new LoginPage(driver);
+		
+		String passwordText = prop.getProperty("samplepassword");
+		
+		
+		
+	}
+}

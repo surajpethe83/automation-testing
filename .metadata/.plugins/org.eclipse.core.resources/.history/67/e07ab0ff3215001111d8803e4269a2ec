@@ -1,0 +1,15 @@
+package exceptionhandling;
+
+public class CustomExceptionClass {
+	
+	public static void checkAge(int age) throws InvalidAgeException {
+		if(age<18) {
+			throw new InvalidAgeException("Invalid vote age");
+		}
+	}
+
+	public static void main(String[] args) {
+		checkAge(15);
+	}
+	
+}

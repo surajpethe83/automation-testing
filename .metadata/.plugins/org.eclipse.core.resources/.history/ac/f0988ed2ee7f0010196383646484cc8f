@@ -1,0 +1,62 @@
+package pageobjects;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+public class CategoryPage {
+
+	WebDriver driver;
+
+	@FindBy(xpath = "//a[@class='btn btn-blue']")
+	WebElement addCategoryBtn;
+
+	public void clickOnAddCategoryBtn() {
+		addCategoryBtn.click();
+	}
+	
+	@FindBy(id = "name")
+	WebElement categoryName;
+
+	public void enterCategoryName() {
+		categoryName.sendKeys("Test Category 1");
+	}
+	
+	@FindBy(id = "select2-category-container")
+	WebElement categorySelectProduct;
+	
+	public void selectCategoryProducts() {
+		categorySelectProduct.click();
+	}
+	
+	@FindBy(xpath = "//div[@class='dz-default dz-message']")
+	WebElement categoryBanner;
+
+	@FindBy(id = "products")
+	WebElement selectCategoryProducts;
+
+	@FindBy(id = "meta-title")
+	WebElement categoryMetaTitle;
+
+	@FindBy(xpath = "//input[@data-placeholder='Meta Keywords']s")
+	WebElement categoryMetaKeywords;
+
+	@FindBy(name = "meta-description")
+	WebElement categoryMetaDescription;
+
+	@FindBy(name = "featured-image")
+	WebElement categoryThumbnailImage;
+
+	@FindBy(id = "featured")
+	WebElement categoryFeatured;
+	
+
+//===========  Contructor  ==========================	
+
+	public CategoryPage(WebDriver driver) {
+		this.driver = driver;
+		PageFactory.initElements(driver, this);
+	}
+
+}

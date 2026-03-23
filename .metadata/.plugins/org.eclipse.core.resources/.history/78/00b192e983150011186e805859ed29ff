@@ -1,0 +1,18 @@
+package practiceprogram;
+
+public class Palindrom {
+
+	public static void main(String[] args) {
+		String s = "suraj";
+		boolean flag = false;
+		
+		
+			if(flag==true) {
+				System.out.println("String is palindrom " + s);
+			}else {
+				System.out.println("String is not palindrom " + s);
+
+			}
+	}
+
+}

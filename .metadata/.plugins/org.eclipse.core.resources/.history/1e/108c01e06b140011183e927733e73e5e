@@ -1,0 +1,9 @@
+package testngannotations;
+
+public class InvocationCountTest {
+	
+	public void invocationCount() {
+		
+	}
+
+}

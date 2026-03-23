@@ -1,0 +1,102 @@
+{
+  "conversationId": "3831b5d9-98c0-467a-9c4d-9ba06919151d",
+  "title": "public static void main(String[] args) { String s\u003d...",
+  "requesterUsername": "surajpethe83",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "public static void main(String[] args) {\r\n\t\tString s\u003d\"Ajay Automates 321\";\r\n\t\tfor(int i\u003ds.length()-1;i\u003e\u003d0;i--) {\r\n\t\t\tSystem.out.print(s.charAt(i));\r\n\t\t}\r\n\t\tSystem.out.println();\r\n\t\tStringBuilder s1\u003dnew StringBuilder(s);\r\n\t\tSystem.out.println(s1.reverse());\r\n\t}"
+      },
+      "currentDocument": {
+        "uri": "/AjayJavaPractice/src/stringpackage/StringReverse.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "GPT-5 mini",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "ca4e2f88-f055-4e98-8a55-8ab576ffb1c4",
+      "role": "user",
+      "timestamp": "2026-02-19T03:05:05.570648Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "GPT-5 mini",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "45150e1a-0943-4993-acf4-cb9379a2b65f",
+      "role": "copilot",
+      "timestamp": "2026-02-19T03:05:07.224526200Z"
+    },
+    {
+      "message": {
+        "text": "share the steps to enable the chat module"
+      },
+      "currentDocument": {
+        "uri": "/AjayJavaPractice/src/stringpackage/StringReverse.java"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "GPT-5 mini",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "9b8b1ba2-3e11-46c6-b427-0b09f5f7a2f4",
+      "role": "user",
+      "timestamp": "2026-02-19T03:06:41.397508300Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "GPT-5 mini",
+        "billingMultiplier": 1.0
+      },
+      "turnId": "76674016-c4c7-4d01-afa8-cbda82f88117",
+      "role": "copilot",
+      "timestamp": "2026-02-19T03:06:41.462471100Z"
+    }
+  ],
+  "creationDate": "2026-02-19T03:05:05.541668400Z",
+  "lastMessageDate": "2026-02-19T03:06:41.969710800Z"
+}

@@ -1,0 +1,9 @@
+package interfaceabstraction;
+
+public interface Interface1 {
+
+	void display();
+	
+	default void diplay2(); 
+	
+}

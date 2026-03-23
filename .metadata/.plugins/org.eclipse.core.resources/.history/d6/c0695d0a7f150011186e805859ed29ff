@@ -1,0 +1,13 @@
+package stringpackage;
+
+public class FrequencyOfEachWordInString {
+	
+	public static void main(String[] args) {
+		String s = "Java is java program language";
+		int count;
+		boolean flag[] = new boolean[s.length()];
+		
+		
+	}
+
+}

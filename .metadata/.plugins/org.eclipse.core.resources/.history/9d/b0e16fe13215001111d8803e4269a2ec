@@ -1,0 +1,9 @@
+package exceptionhandling;
+
+public class CustomExceptionClass {
+	
+	public static void checkAge(int age) {
+		
+	}
+
+}

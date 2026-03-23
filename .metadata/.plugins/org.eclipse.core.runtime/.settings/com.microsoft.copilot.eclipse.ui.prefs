@@ -1,0 +1,2 @@
+eclipse.preferences.version=1
+mcp={\n  "servers"\: {\n    "io.github.github/github-mcp-server"\: {\n      "type"\: "http",\n      "url"\: "https\://api.githubcopilot.com/mcp/",\n      "requestInit"\: {\n        "headers"\: {}\n      },\n      "x-metadata"\: {\n        "registry"\: {\n          "api"\: {\n            "baseUrl"\: "https\://api.mcp.github.com",\n            "version"\: "v0.1"\n          },\n          "mcpServer"\: {\n            "name"\: "io.github.github/github-mcp-server",\n            "version"\: "0.30.3"\n          }\n        }\n      }\n    }\n  }\n}

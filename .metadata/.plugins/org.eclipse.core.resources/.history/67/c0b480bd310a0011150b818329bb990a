@@ -1,0 +1,8 @@
+package interfaceabstraction;
+
+public class MainClass {
+
+	Interface1 obj = new ChildInterface();
+	
+	
+}

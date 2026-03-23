@@ -1,0 +1,15 @@
+package testngannotations;
+
+import org.testng.annotations.Parameters;
+
+public class ParametarizationTest {
+
+	
+	@Test
+	@Parameters({"browser","env"})
+	public void launchApp() {
+		
+		
+	}
+	
+}
